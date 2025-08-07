@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "delegate_asmnt4", "delegate_asmnt4.csproj", "{B2E13A07-249C-4813-A228-78ABD9B32F70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2E13A07-249C-4813-A228-78ABD9B32F70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2E13A07-249C-4813-A228-78ABD9B32F70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2E13A07-249C-4813-A228-78ABD9B32F70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2E13A07-249C-4813-A228-78ABD9B32F70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4AAC3BF6-C89A-466E-8E75-E4E8E59FFC91}
+	EndGlobalSection
+EndGlobal
